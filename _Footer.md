@@ -1,1 +1,1 @@
-![ШУТ](https://kiranderson.github.io/art/logo1.png)
+![ШУТ](logo.png)
